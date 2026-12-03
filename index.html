@@ -1,0 +1,145 @@
+<!--
+Section: Web Development I Lab
+Project: Personal Portfolio Website
+Page: index.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio </title>
+</head>
+<body>
+
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Abhijeet Maddheshiya</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section id="home">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Hello! I am a BCA student learning web development
+               and programming. Welcome to my personal website.</p>
+            <p>I enjoy learning technology and building useful projects.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/profile.jpg"
+                 alt="Profile photograph of the portfolio owner"
+                 width="200">
+
+            <p>I am a Bachelor of Computer Applications student.
+               I am developing my skills in HTML, CSS, Python,
+               and computer science fundamentals.</p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>Personal Portfolio Website</h3>
+                <p>A website that introduces me and displays
+                   my skills and projects.</p>
+            </article>
+
+            <article>
+                <h3>Number System Converter</h3>
+                <p>A Python program that converts decimal numbers
+                   into binary and binary numbers into decimal.</p>
+            </article>
+
+            <article>
+                <h3>Student Marks Calculator</h3>
+                <p>A program that calculates students' total marks
+                   and percentage.</p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>My Technical Skills</h2>
+
+            <table border="1">
+                <caption>Technical Skills and Learning Levels</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Learning Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Python</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>Computer Fundamentals</td>
+                        <td>Learning</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Use the form below to send me a message.</p>
+
+            <form action="#" method="get">
+                <p>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name"
+                           required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email address"
+                           required>
+                </p>
+
+                <p>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message"
+                              placeholder="Write your message here"
+                              rows="5" required></textarea>
+                </p>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Personal Portfolio. All rights reserved.</p>
+        <p>Created as part of my Web Development I Lab assignment.</p>
+        <a href="#home">Back to top</a>
+    </footer>
+
+</body>
+</html>
